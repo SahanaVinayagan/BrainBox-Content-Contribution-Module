@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BrainBox Articles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>BrainBox - Content Contribution</h1>
+
+<div id="article-form">
+    <h2>Add New Article</h2>
+    <input type="text" id="title" placeholder="Title" required />
+    <input type="text" id="author" placeholder="Author" required />
+    <textarea id="content" placeholder="Content" required></textarea>
+    <button onclick="addArticle()">Submit Article</button>
+</div>
+
+<div id="search-section">
+    <input type="text" id="searchInput" placeholder="Search by title" oninput="searchArticles()" />
+</div>
+
+<div id="articles"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
